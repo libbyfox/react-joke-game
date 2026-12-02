@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import "./JokeGame.css";
 
 function JokeGame() {
     const [joke, setJoke] = useState({});
@@ -13,16 +14,16 @@ function JokeGame() {
         fetchJoke();
     }, []);
 
-    return (
-        <div>
-            <h1>Joke Game</h1>
-            <p>Setup: {joke.setup}</p>
-            <p>Punchline: {joke.delivery}</p>
-            <button onClick={fetchJoke}>
+return (
+    <div className="joke-game">
+        <h1>Joke Game</h1>
+        <p>Setup: {joke.setup}</p>
+        <p>Punchline: {joke.delivery}</p>
+        <button onClick={fetchJoke}>
             Generate Another Joke
-            </button>       
-             </div>
-    );
+        </button>
+    </div>
+);
 }
 
 export default JokeGame;
